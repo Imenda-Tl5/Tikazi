@@ -1,0 +1,64 @@
+/* COLOR THEME ONLY - Bright purple main + green buttons + musty yellow accents */
+
+:root {
+    --bright-purple:    #BF40BF;     /* vivid bright purple */
+    --purple-light:     #F3E5F5;     /* very light purple background */
+    --purple-dark:      #8E24AA;     /* deeper purple for hover/contrast */
+
+    --button-green:     #4CAF50;     /* vibrant green for buttons/links */
+    --button-green-hover: #388E3C;   /* darker green on hover */
+
+    --musty-yellow:     #E1AD01;     /* muted/musty yellow accents */
+}
+
+/* Apply to body / overall page */
+body {
+    background-color: var(--purple-light);
+}
+
+/* Headings & main titles */
+.main-title,
+.main-title-large,
+h1, h2, h3 {
+    color: var(--bright-purple);
+}
+
+/* Colorful letter spans / special accents */
+.colorful-letter {
+    color: var(--musty-yellow);
+}
+
+/* Progress bars */
+.progress-bar span {
+    background-color: var(--bright-purple);
+}
+
+/* Links & button-like elements */
+a,
+.link,
+.link-no-scale,
+a[href] {
+    color: var(--button-green);
+}
+
+a:hover,
+.link:hover,
+.link-no-scale:hover,
+a[href]:hover {
+    color: var(--button-green-hover);
+}
+
+/* Footer */
+footer {
+    background-color: var(--bright-purple);
+    color: white;
+}
+
+/* Optional subtle accents on sections/cards */
+.baby-pink-light,
+.skills,
+.card,
+.grid-system-2 section {
+    border-left: 4px solid var(--bright-purple);
+    box-shadow: 0 2px 10px rgba(191, 64, 191, 0.12);
+}

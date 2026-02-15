@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Review this part and modify it to your liking -->
+  <meta name="description" content="Sample text for portfolio template meta tag">
+  <meta name="keywords" content="Sample text for portfolio template meta tag">
+  <meta name="author" content="Sample text for portfolio template meta tag">
+  <title>Project1</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link rel="stylesheet" type="text/css" href="style-project.css">
+  <!-- font for the quote -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+  <!-- font for the body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+  <!-- font for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./global.css">
+
+  <!-- Fade-in effect styles (only addition) -->
+  <style>
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <nav class="sticky">
+    <label for="drop" class="toggle" id="main-toggle">
+      <span class="nav-icon"></span>
+    </label>
+    <input type="checkbox" id="drop">
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about-me.html">About me</a></li>
+      <li><a href="skill-set.html">Skill-set</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="index.html#contact-me">Contact me</a></li>
+    </ul>
+  </nav>
+
+  <!-- project name -->
+  <section class="w-900 padding center fade-in-section">
+    <h2 class="medium-spacing-halfsize">Art, Robotics & Healing</h2>
+    <p class="center italic">Where creativity meets care</p>
+  </section>
+
+  <!-- about this project -->
+  <section class="w-900 padding center fade-in-section">
+    <h3 class="main-title">Tikazi's Beautiful World</h3>
+    <section>
+      <p class="justify">Tikazi pours her heart into everything she touches — drawing and painting bring her calm and color, modelling lets her shape beauty with her hands, robotics sparks her curiosity for how things work, psychology helps her understand hearts and minds, and being a doctor lets her heal with kindness and care.</p>
+      <p class="justify">Girls like Tikazi are rare magic — soft and strong, creative and wise, always finding ways to make the world a little brighter, a little kinder, and a little more beautiful.</p>
+    </section>
+  </section>
+
+  <section class="w-900 padding fade-in-section">
+    <h3 class="main-title center">What makes this special</h3>
+    <p class="justify">This space celebrates the way Tikazi blends art, science, and compassion — every brushstroke, every circuit, every conversation, every healing moment is full of love and intention.</p>
+    <p class="center">Explore more of her heart on <span class="italic colorful-letter"><a class="link" href="https://github.com/" target="_blank">GitHub </a></span>!</p>
+  </section>
+
+  <section class="wrapper fade-in-section">
+    <section class="column card">
+      <p class="bold center">Passions</p>
+      <ul class="no-bullet-list no-padding-list-item">
+        <li><span class="colorful-letter">Drawing & Painting</span></li>
+        <li><span class="colorful-letter">Modelling</span></li>
+        <li><span class="colorful-letter">Robotics</span></li>
+        <li><span class="colorful-letter">Psychology</span></li>
+        <li><span class="colorful-letter">Healing as a doctor</span></li>
+        <li><span class="colorful-letter">Making things beautiful</span></li>
+        <li><span class="colorful-letter">Understanding hearts</span></li>
+        <li><span class="colorful-letter">Creating with love</span></li>
+      </ul>
+    </section>
+    <section class="column card">
+      <p class="bold center">Superpowers</p>
+      <ul class="no-bullet-list no-padding-list-item">
+        <li><span class="colorful-letter">Gentle creativity</span></li>
+        <li><span class="colorful-letter">Curious mind</span></li>
+        <li><span class="colorful-letter">Healing touch</span></li>
+        <li><span class="colorful-letter">Quiet strength</span></li>
+        <li><span class="colorful-letter">Endless kindness</span></li>
+        <li><span class="colorful-letter">Turning ideas into art</span></li>
+        <li><span class="colorful-letter">Making people feel seen</span></li>
+        <li><span class="colorful-letter">Always blooming</span></li>
+      </ul>
+    </section>
+  </section>
+
+  <!-- what did i learn -->
+  <section class="w-900 padding center baby-pink-light fade-in-section">
+    <h3 class="main-title">What Tikazi loves about this journey</h3>
+    <ul class="justify padding-list-10">
+      <li class="no-padding-list-item"><span class="bold">Every line she draws</span> feels like breathing life into something new.</li>
+      <li class="no-padding-list-item"><span class="bold">Every robot she builds</span> teaches her patience and wonder.</li>
+      <li class="no-padding-list-item"><span class="bold">Every mind she understands</span> reminds her how deep and beautiful people are.</li>
+      <li class="no-padding-list-item"><span class="bold">Every patient she helps</span> fills her heart with purpose and warmth.</li>
+      <li class="no-padding-list-item">Girls like Tikazi show us that softness and strength can live in perfect harmony.</li>
+      <li class="no-padding-list-item">That creativity, care, curiosity, and compassion can change everything — quietly and powerfully.</li>
+      <li class="no-padding-list-item">And the best part? She does it all with a smile that feels like home.</li>
+    </ul>
+  </section>
+
+  <p class="wrapper justify-content"><a href="portfolio.html" class="link-no-scale colorful-letter">Back to portfolio</a></p>
+
+  <!-- footer -->
+  <footer>@Tikazi 2024</footer>
+
+  <!-- Fade-in script (only addition) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.fade-in-section');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target); // animate only once
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -80px 0px'
+      });
+
+      sections.forEach(section => observer.observe(section));
+    });
+  </script>
+
+  <!-- Your original script (unchanged) -->
+  <script>
+    // Scroll fade-in
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 140) { // adjust threshold
+        document.body.classList.add('scrolled');
+      } else {
+        document.body.classList.remove('scrolled');
+      }
+    });
+    // Initial check
+    if (window.scrollY > 140) {
+      document.body.classList.add('scrolled');
+    }
+    // Optional: detect keyboard open on mobile (approximation)
+    let lastHeight = window.innerHeight;
+    window.addEventListener('resize', () => {
+      const newHeight = window.innerHeight;
+      if (newHeight < lastHeight * 0.85) {
+        document.body.classList.add('keyboard-open');
+      } else {
+        document.body.classList.remove('keyboard-open');
+      }
+      lastHeight = newHeight;
+    });
+  </script>
+
+</body>
+</html>

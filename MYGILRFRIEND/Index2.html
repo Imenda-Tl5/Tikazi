@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Review this part and modify it to your liking -->
+  <meta name="description" content="Sample text for portfolio template meta tag">
+  <meta name="keywords" content="Sample text for portfolio template meta tag">
+  <meta name="author" content="Sample text for portfolio template meta tag">
+  <title>My portfolio website</title>
+  <!-- Adding favicon for older and modern browsers,
+          It is best to add favicon to the main folder,
+          I used an only ico converter for best result,
+          Do not forget to clear you cache to see the changes -->
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <!-- font for the quote -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+  <!-- font for the body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+  <!-- font for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./global.css">
+
+  <!-- Fade-in effect styles (only addition) -->
+  <style>
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <nav class="sticky">
+    <label for="drop" class="toggle" id="main-toggle">
+      <span class="nav-icon"></span>
+    </label>
+    <input type="checkbox" id="drop">
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about-me.html">About me</a></li>
+      <li><a href="skill-set.html">Skill-set</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="#contact-me">Contact me</a></li>
+    </ul>
+  </nav>
+
+  <!-- introduction -->
+  <header class="grid-system-2 w-900 padding fade-in-section">
+    <section class="align-center">
+      <h1 class="medium-spacing">Hello, I am</h1>
+      <h1 class="large">Tikazi</h1>
+      <p class="justify">Girls like Tikazi have that soft, magical glow — the kind that makes hearts feel lighter just by being near them. Sweet smiles, gentle hearts, endless creativity, and a quiet strength that turns ordinary days into something beautiful.</p>
+    </section>
+    <section class="center align-center">
+      <img class="header-img max-width max-height" src="assets/profile-pic.png" alt="profile-picture">
+    </section>
+  </header>
+
+  <!-- quote -->
+  <article class="baby-pink fade-in-section">
+    <p class="quote uppercase">Girls are poetry in motion, made of stardust, kindness, and a little bit of wild magic.</p>
+    <p>And the world is always prettier when they're in it.</p>
+  </article>
+
+  <!-- about me -->
+  <section class="wrapper fade-in-section">
+    <section class="margin-auto">
+      <img class="max-width max-height" src="assets/about-me.png" alt="about-me-logo">
+    </section>
+    <section class="justify align-center">
+      <p class="bold">About me</p>
+      <p>Girls like Tikazi carry a special kind of light — soft but powerful, quiet but unforgettable. They notice the little things, care deeply, laugh with their whole heart, and make everywhere they go feel warmer and more alive.</p>
+      <p>Creative, kind, brave, and always blooming in the most beautiful ways.</p>
+      <p class="padding-top"><a href="about-me.html" class="button-outline">More info</a></p>
+    </section>
+  </section>
+
+  <!-- skills -->
+  <section class="fade-in-section">
+    <h3 class="main-title center padding">Skills</h3>
+  </section>
+  <section class="wrapper fade-in-section">
+    <section class="column">
+      <p class="padding-bottom">Medical & Healing skills</p>
+      <section class="skills">
+        <ul class="no-bullet-list no-padding-list-item">
+          <li>
+            <p>patient diagnosis</p>
+            <span class="progress-bar"><span class="html"></span></span>
+          </li>
+          <li>
+            <p>medical knowledge</p>
+            <span class="progress-bar"><span class="css"></span></span>
+          </li>
+          <li>
+            <p>compassionate care</p>
+            <span class="progress-bar"><span class="javascript"></span></span>
+          </li>
+          <li>
+            <p>emergency response</p>
+            <span class="progress-bar"><span class="php"></span></span>
+          </li>
+        </ul>
+      </section>
+    </section>
+    <section class="column">
+      <p class="padding-bottom">Professional qualities</p>
+      <section class="skills">
+        <ul class="no-bullet-list no-padding-list-item">
+          <li>
+            <p>empathy & listening</p>
+            <span class="progress-bar"><span class="comm-adapt"></span></span>
+          </li>
+          <li>
+            <p>team collaboration</p>
+            <span class="progress-bar"><span class="team-player"></span></span>
+          </li>
+          <li>
+            <p>problem solving</p>
+            <span class="progress-bar"><span class="problem-solving"></span></span>
+          </li>
+          <li>
+            <p>calm under pressure</p>
+            <span class="progress-bar"><span class="open-minded"></span></span>
+          </li>
+        </ul>
+      </section>
+    </section>
+  </section>
+
+  <!-- Projects -->
+  <section class="fade-in-section">
+    <h3 class="main-title center padding">Projects I am currently working on</h3>
+  </section>
+  <section class="wrapper fade-in-section">
+    <section class="column card justify flex">
+      <img class="box" src="assets/project1.png" alt="project1">
+      <p class="padding bold center">Project name here</p>
+      <p>Project description here.</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium totam, iusto recusandae, repudiandae
+        molestias adipisci perferendis, beatae quia voluptates aspernatur consequatur minima? Maiores neque
+        ullam explicabo, autem molestiae velit delectus?</p>
+      <p class="padding-top bottom"><a href="portfolio.html" class="button-outline">Portfolio</a></p>
+    </section>
+    <section class="column card justify flex">
+      <img class="box" src="assets/project2.png" alt="project2">
+      <p class="padding bold center">Project name here</p>
+      <p>Project description here.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum dignissimos facilis molestias, laborum
+        repellendus delectus accusantium, laboriosam aut cupiditate culpa eum animi deleniti nostrum quibusdam
+        consequatur eos in exercitationem dolores!</p>
+      <p class="padding-top bottom"><a href="portfolio.html" class="button-outline">Portfolio</a></p>
+    </section>
+  </section>
+
+  <!-- contact me -->
+  <section id="contact-me" class="grid-system-2 w-900 padding fade-in-section">
+    <section class="margin-auto">
+      <img class="max-width max-height" src="assets/Contact-me-img.png" alt="contact-me-illustration">
+    </section>
+    <section class="margin-auto align-center">
+      <h1 class="medium-spacing center">Let's get in touch!<span></span></h1>
+      <section class="box-contact margin-auto padding-top">
+        <span>
+          <a href="https://www.linkedin.com/" target="_blank"><img class="logo" src="assets/linkedin.png" alt=""></a>
+        </span>
+        <span>
+          <a href="https://github.com/" target="_blank"><img class="logo" src="assets/github.png" alt=""></a>
+        </span>
+        <span>
+          <a href="mailto:xy@gmail.com" target="_blank"><img class="logo" src="assets/email.png" alt=""></a>
+        </span>
+      </section>
+    </section>
+  </section>
+
+  <!-- special thanks -->
+  <section class="fade-in-section">
+    <p class="small thanks justify w-900 padding-left">*Thanks for the illustration:
+      <a class="link colorful-letter" href="https://storyset.com/work" target="_blank">work illustrations</a> by
+      Storyset
+    </p>
+    <p class="small thanks justify w-900 padding-left">*Thanks for the icons:
+      <span><a class="link colorful-letter" href="https://www.iconfinder.com/Flatart" target="_blank">flatart,
+      </a></span>
+      <span><a class="link colorful-letter" href="https://www.iconfinder.com/font-awesome" target="_blank">font
+        awesome, </a></span>
+      <span><a class="link colorful-letter" href="https://www.iconfinder.com/fluent-designsystem"
+      target="_blank">microsoft, </a></span>
+      <span><a class="link colorful-letter" href="https://www.iconfinder.com/Chanut-is" target="_blank">chanut is
+        indurstries, </a></span>
+      <span><a class="link colorful-letter" href="https://www.iconfinder.com/Kalashnyk" target="_blank">kalash
+      </a></span>
+      on Iconfinder
+    </p>
+  </section>
+
+  <!-- footer -->
+  <footer>@Tikazi 2024</footer>
+
+  <!-- Fade-in script (only addition) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.fade-in-section');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target); // animate only once
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -80px 0px'
+      });
+
+      sections.forEach(section => observer.observe(section));
+    });
+  </script>
+
+  <!-- Your original script (unchanged) -->
+  <script>
+    // Scroll fade-in
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 140) { // adjust threshold
+        document.body.classList.add('scrolled');
+      } else {
+        document.body.classList.remove('scrolled');
+      }
+    });
+    // Initial check
+    if (window.scrollY > 140) {
+      document.body.classList.add('scrolled');
+    }
+    // Optional: detect keyboard open on mobile (approximation)
+    let lastHeight = window.innerHeight;
+    window.addEventListener('resize', () => {
+      const newHeight = window.innerHeight;
+      if (newHeight < lastHeight * 0.85) {
+        document.body.classList.add('keyboard-open');
+      } else {
+        document.body.classList.remove('keyboard-open');
+      }
+      lastHeight = newHeight;
+    });
+    // Use Intersection Observer to detect when elements enter viewport
+    document.addEventListener('DOMContentLoaded', () => {
+      const fadeElements = document.querySelectorAll('.fade-text'); // Select all elements with class
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible'); // Add visible class when scrolled into view
+            observer.unobserve(entry.target); // Stop observing once faded in (optional for perf)
+          }
+        });
+      }, {
+        threshold: 0.1, // Trigger when 10% of element is visible
+        rootMargin: '0px 0px -50px 0px' // Slight offset for smoother trigger
+      });
+      fadeElements.forEach((el) => observer.observe(el));
+    });
+  </script>
+
+</body>
+</html>

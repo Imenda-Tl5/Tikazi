@@ -1,0 +1,148 @@
+/* ==============================================
+   Modern Responsive Bottom Dock / Nav Bar
+   + Scroll-triggered fade-in + slide-up effect
+   + Glassmorphism + mobile-first
+=============================================== */
+
+:root {
+  --dock-height-mobile: 74px;
+  --dock-height-desktop: 82px;
+  --dock-bg: rgba(15, 15, 30, 0.88);
+  --dock-blur: blur(20px);
+  --dock-border: 1px solid rgba(255, 255, 255, 0.07);
+  --active-color: #6366f1;         /* indigo-500 */
+  --inactive-color: #a1a1aa;       /* zinc-400 */
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.dock {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--dock-height-mobile);
+  background: var(--dock-bg);
+  backdrop-filter: var(--dock-blur);
+  -webkit-backdrop-filter: var(--dock-blur);
+  border-top: var(--dock-border);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -6px 24px var(--shadow-color);
+
+  /* Scroll fade-in effect: starts hidden */
+  opacity: 0;
+  transform: translateY(40px);
+  transition: var(--transition);
+}
+
+/* Show dock when scrolled down (adjust 120px to your preference) */
+body.scrolled .dock {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Inner container */
+.dock-inner {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+  padding: 0 16px;
+}
+
+/* Nav items */
+.dock-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--inactive-color);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 500;
+  transition: var(--transition);
+  padding: 8px 12px;
+  border-radius: 12px;
+  width: 64px;
+  touch-action: manipulation;
+}
+
+.dock-item svg {
+  width: 26px;
+  height: 26px;
+  margin-bottom: 4px;
+  transition: var(--transition);
+  fill: currentColor;
+}
+
+.dock-item.active,
+.dock-item:hover {
+  color: var(--active-color);
+  background: rgba(99, 102, 241, 0.12);
+  transform: translateY(-4px);
+}
+
+.dock-item.active svg {
+  transform: scale(1.18);
+}
+
+/* Ripple effect on tap (mobile feel) */
+.dock-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  background: var(--active-color);
+  opacity: 0;
+  transform: scale(0.3);
+  transition: all 0.45s ease-out;
+  pointer-events: none;
+}
+
+.dock-item:active::before {
+  opacity: 0.18;
+  transform: scale(1.8);
+}
+
+/* Desktop version – pill shape, centered */
+@media (min-width: 768px) {
+  .dock {
+    bottom: 28px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 420px;
+    height: var(--dock-height-desktop);
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.45);
+    --icon-size: 28px;
+  }
+
+  .dock-inner {
+    padding: 0 24px;
+  }
+
+  .dock-item {
+    padding: 10px 16px;
+    width: auto;
+  }
+
+  .dock-item svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* Optional: hide dock when keyboard is open (common mobile pattern) */
+@media (max-width: 767px) {
+  .keyboard-open .dock {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}

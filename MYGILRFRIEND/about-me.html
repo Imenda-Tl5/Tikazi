@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Review this part and modify it to your liking -->
+  <meta name="description" content="Sample text for portfolio template meta tag">
+  <meta name="keywords" content="Sample text for portfolio template meta tag">
+  <meta name="author" content="Sample text for portfolio template meta tag">
+  <title>About me</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link rel="stylesheet" type="text/css" href="style-about-me.css">
+  <!-- font for the quote -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+  <!-- font for the body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+  <!-- font for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./global.css">
+
+  <!-- Fade-in effect styles (only addition) -->
+  <style>
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <nav class="sticky">
+    <label for="drop" class="toggle" id="main-toggle">
+      <span class="nav-icon"></span>
+    </label>
+    <input type="checkbox" id="drop">
+    <ul class="main-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about-me.html">About me</a></li>
+      <li><a href="skill-set.html">Skill-set</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="index.html#contact-me">Contact me</a></li>
+    </ul>
+  </nav>
+
+  <!-- about me -->
+  <!-- section1 - introduction -->
+  <section class="grid-system-2 w-900 padding fade-in-section">
+    <section class="center align-center">
+      <img class="max-width" src="assets/about-me1.png" alt="picture-of-me">
+    </section>
+    <section class="justify">
+      <h2 class="main-title-large">Who Am I?</h2>
+      <p>I am Tikazi</p>
+      <p>Girls like Tikazi have this gentle, radiant energy — the kind that makes people feel instantly safe and happy. Soft-hearted, quietly brilliant, always noticing the beauty in small things, and turning every moment into something a little more magical.</p>
+      <p class="quote uppercase center"><span class="colorful-letter">Girls are walking poetry</span> — soft, strong, and unforgettable all at once.</p>
+      <p>They carry sunshine in their smile, courage in their heart, and a sparkle that lights up even the quietest days.</p>
+    </section>
+  </section>
+
+  <!-- section2 - background story -->
+  <section class="grid-system-2 w-900 padding fade-in-section">
+    <section class="justify">
+      <h2 class="main-title-large center">How it all started...</h2>
+      <p>Girls like Tikazi are born dreamers — always curious, always creating, always finding new ways to bring a little more beauty into the world. They fall in love with ideas, chase what makes their heart race, and turn passion into something the rest of us can feel too.</p>
+      <p class="italic">- There's magic in every girl who dares to dream big.</p>
+      <p>They start small, stay gentle, grow fearless, and somehow end up inspiring everyone around them without even trying.</p>
+    </section>
+    <section class="center align-center">
+      <img class="max-width" src="assets/about-me2.png" alt="story-of-myself">
+    </section>
+  </section>
+
+  <!-- section3 - future plans -->
+  <section class="w-900 fade-in-section">
+    <section class="baby-pink-light">
+      <h3 class="main-title center">Future plans</h3>
+      <ul class="justify padding-list-10">
+        <li class="no-padding-list-item">
+          Girls like Tikazi are always growing — learning new things, chasing dreams, and turning ideas into something lovely. <span class="bold colorful-letter">Always blooming</span> in the most beautiful ways.
+        </li>
+        <li class="no-padding-list-item">
+          They fill their days with things that make their soul happy — creating, exploring, loving fiercely, and spreading kindness wherever they go.
+        </li>
+        <li class="no-padding-list-item">
+          Every new adventure is a chance to shine brighter, love deeper, and remind the world how powerful softness can be.
+        </li>
+        <li class="no-padding-list-item">
+          And the best part? <span class="bold uppercase colorful-letter">They do it all with grace</span> — quietly proving that girls really can do anything.
+        </li>
+        <p>Something important here — <span class="italic">believing in beauty, kindness, and never stopping the glow.</span></p>
+      </ul>
+    </section>
+  </section>
+
+  <!-- section4 - hobbies -->
+  <section class="margin-trbl10 fade-in-section">
+    <section>
+      <h3 class="main-title center padding">Hobbies and Free Time Activities</h3>
+    </section>
+    <section class="grid-system-4 w-900">
+      <section class="card small-card justify">
+        <img class="box margin-auto hobbies" src="assets/dog.png" alt="hobbies1">
+        <p class="bold center">My dog</p>
+        <p>Girls like Tikazi adore the little things that bring joy — a wagging tail, warm cuddles, and the kind of love that makes every day feel softer.</p>
+      </section>
+      <section class="card small-card justify">
+        <img class="box margin-auto hobbies" src="assets/board-game.png" alt="hobbies2">
+        <p class="bold center">Playing</p>
+        <p>Laughter, silly moments, and the happiness that comes from just being present — girls know how to make even the smallest games feel like magic.</p>
+      </section>
+      <section class="card small-card justify">
+        <img class="box margin-auto hobbies" src="assets/coding.png" alt="hobbies3">
+        <p class="bold center">Coding</p>
+        <p>Creating something from nothing, solving puzzles with heart, and building beautiful things — girls like Tikazi turn logic into art every day.</p>
+      </section>
+      <section class="card small-card justify">
+        <img class="box margin-auto hobbies" src="assets/plot-reading.png" alt="hobbies4">
+        <p class="bold center">Weird stuff</p>
+        <p>Embracing the quirky, the dreamy, the unexpected — girls have that special talent for finding joy in all the wonderfully strange corners of life.</p>
+      </section>
+    </section>
+  </section>
+
+  <!-- footer -->
+  <footer>@Tikazi 2024</footer>
+
+  <!-- Fade-in script (only addition) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.fade-in-section');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target); // animate only once
+          }
+        });
+      }, {
+        threshold: 0.25,
+        rootMargin: '0px 0px -80px 0px'
+      });
+
+      sections.forEach(section => observer.observe(section));
+    });
+  </script>
+
+</body>
+</html>
